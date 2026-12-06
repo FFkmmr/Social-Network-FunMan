@@ -3,7 +3,7 @@
 
 ### Figma layout:
 https://www.figma.com/design/vTYiYFZdk0sQVGZ8Hk93US/Untitled?node-id=0-1&t=xw2K0OnTneVTS5qu-1
-<img src="[https://drive.google.com/file/d/1eB5LUyUEfxmXjSGOdTRRdV7W_XuaXBWh/view?usp=sharing](https://drive.google.com/file/d/1eB5LUyUEfxmXjSGOdTRRdV7W_XuaXBWh/preview)" width="300"/>
+<img src="https://drive.google.com/file/d/1eB5LUyUEfxmXjSGOdTRRdV7W_XuaXBWh/preview" width="300"/>
 
 ### The project is a social network inspired by popular analogues, developed with the author's unique features. At this stage, the project includes a minimal set of basic functions for use:
 
@@ -11,7 +11,7 @@ OAuth registration/authorization and manual sign-in with registration:
 
 | Authorization | Signin |
 |---------------|--------|
-| <img src="https://drive.google.com/uc?export=view&id=14e95hqWNmk8buqtx06KM8DjgnC-RH1oq"/> | <img src="https://drive.google.com/uc?export=view&id=11eWCxidGjDpfzmyCMV-ZXlp9WE7hhNui" width="300"/> |
+| <img src="https://drive.google.com/uc?export=view&id=14e95hqWNmk8buqtx06KM8DjgnC-RH1oq" width="300"/> | <img src="https://drive.google.com/uc?export=view&id=11eWCxidGjDpfzmyCMV-ZXlp9WE7hhNui" width="300"/> |
 
 ---
 
