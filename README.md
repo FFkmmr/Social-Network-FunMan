@@ -11,7 +11,7 @@ OAuth registration/authorization and manual sign-in with registration:
 
 | Authorization | Signin |
 |---------------|--------|
-| <img src="https://drive.google.com/uc?export=view&id=14e95hqWNmk8buqtx06KM8DjgnC-RH1oq" width="300"/> | <img src="https://drive.google.com/uc?export=view&id=11eWCxidGjDpfzmyCMV-ZXlp9WE7hhNui" width="300"/> |
+| <img src="https://drive.google.com/uc?export=view&id=14e95hqWNmk8buqtx06KM8DjgnC-RH1oq"/> | <img src="https://drive.google.com/uc?export=view&id=11eWCxidGjDpfzmyCMV-ZXlp9WE7hhNui" width="300"/> |
 
 ---
 
