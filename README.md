@@ -3,7 +3,7 @@
 
 ### Figma layout:
 https://www.figma.com/design/vTYiYFZdk0sQVGZ8Hk93US/Untitled?node-id=0-1&t=xw2K0OnTneVTS5qu-1
-<img src="https://drive.google.com/file/d/1eB5LUyUEfxmXjSGOdTRRdV7W_XuaXBWh/preview" width="300"/>
+<img src="https://drive.google.com/uc?export=view&id=1eB5LUyUEfxmXjSGOdTRRdV7W_XuaXBWh" width="300"/>
 
 ### The project is a social network inspired by popular analogues, developed with the author's unique features. At this stage, the project includes a minimal set of basic functions for use:
 
